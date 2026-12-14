@@ -1,0 +1,32 @@
+{
+	"EngineSettings": {
+		"moduleAddress": 7815984,
+		"moduleOffset": [
+			528,
+			288
+		],
+		"staticOffset": 3648
+	},
+	"GameSettings": {
+		"moduleAddress": 7643256,
+		"moduleOffset": [
+			1088,
+			528
+		],
+		"staticOffset": 2688
+	},
+	"IdleGameManager": {
+		"moduleAddress": 7655936,
+		"moduleOffset": [
+			3872
+		],
+		"staticOffset": ""
+	},
+	"Import_Revision": "A",
+	"Import_Version_Major": 660,
+	"Import_Version_Minor": ".1",
+	"Platform": "21",
+	"Pointer_Revision": "J",
+	"Pointer_Version_Major": 659,
+	"Pointer_Version_Minor": ".1"
+}
